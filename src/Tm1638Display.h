@@ -6,7 +6,7 @@
 
 class Tm1638Display {
 public:
-    static constexpr uint8_t kDefaultBrightness = 3;
+    static constexpr uint8_t kDefaultBrightness = 7;
 
     explicit Tm1638Display(uint8_t brightness = kDefaultBrightness);
 

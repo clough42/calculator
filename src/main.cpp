@@ -28,7 +28,7 @@ const KeyInput KEY_MAP[5][4] = {
 };
 
 CalculatorCore calculator(10);
-Tm1638Display display(3);
+Tm1638Display display;
 ClearKeyShortcuts clearKeyShortcuts;
 bool displayTestActive = false;
 uint8_t displayTestPoint = 0;
