@@ -61,7 +61,7 @@ and ten SEG output columns. Negative values use the center segment in the blank
 position immediately before the number; when all ten digit positions are in
 use, the rightmost `h` channel drives the separate minus segment instead. A
 decimal point is not rendered on the rightmost digit. Brightness defaults to
-level 3 and can be changed from 0 to 7.
+level 7 and can be changed from 0 to 7.
 
 Hold **C** and tap the arithmetic **+** or **−** key to change brightness one
 level at a time; `b0` through `b7` remains on the display until **C** is
